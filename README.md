@@ -1,6 +1,6 @@
 # 🏖️ Desafio: Página Local Turístico
 
-Uma *landing page* simples e objetiva sobre um destino turístico, desenvolvida como projeto prático durante a formação de Frontend da **Rocketseat**.
+Uma *landing page* simples e objetiva sobre uma página de receita, desenvolvida como projeto prático durante a formação de Frontend da **Rocketseat**.
 
 > 🔗 **[Clique aqui para ver a página rodando ao vivo (GitHub Pages)](https://abnerlevy.github.io/Pagina_De_Receita/)**
 
