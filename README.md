@@ -1,4 +1,4 @@
-# 🏖️ Desafio: Página Local Turístico
+# 🏖️ Desafio: Página de Receita
 
 Uma *landing page* simples e objetiva sobre uma página de receita, desenvolvida como projeto prático durante a formação de Frontend da **Rocketseat**.
 
